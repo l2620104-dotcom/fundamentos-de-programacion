@@ -1,4 +1,4 @@
-/*Nombre: Cristian Chavarria Alvarado
+package tema2;/*Nombre: Cristian Chavarria Alvarado
 fecha: 23/09/26
 Proposito: Registro de alumnos*/
 import java.util.Scanner;

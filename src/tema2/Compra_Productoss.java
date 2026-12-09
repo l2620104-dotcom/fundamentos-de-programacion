@@ -1,4 +1,4 @@
-/*Nombre: Cristian Chavarria Alvarado
+package tema2;/*Nombre: Cristian Chavarria Alvarado
 fecha: 30/09/2026
 Proposito: Compra de productos*/
 import java.util.Scanner;

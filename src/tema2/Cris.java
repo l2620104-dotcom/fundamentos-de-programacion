@@ -1,3 +1,5 @@
+package tema2;
+
 import java.util.Scanner; //libreria de Scanner
 
 /*Nombre: Cristian Chavarria Alvarado

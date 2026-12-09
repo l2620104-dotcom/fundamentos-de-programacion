@@ -1,4 +1,4 @@
-/*Nombre: Cristian Chavarria Alvarado
+package tema2;/*Nombre: Cristian Chavarria Alvarado
 fecha: 23/09/26
 Proposito: introduccion a programar*/
 import java.util.Scanner;
